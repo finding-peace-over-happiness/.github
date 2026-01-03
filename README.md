@@ -1,1 +1,3 @@
-# .github
+# *Finding Peace Over Happiness — The Shaolin Path to Inner Mastery*
+## *Discover why pursuing happiness keeps you trapped and how to find lasting peace instead. Learn Shaolin principles for spiritual mastery, acceptance, and inner stability regardless of circumstances. Learn to master your mind, face your fears, and find internal completeness.* [More details…](https://spiritualkhazaana.com/web-stories/finding-peace-over-happiness/)
+## #findingpeace #PeaceOverHappiness #ShaolinWisdom #ShiHengYi #InnerPeace #Mindfulness #SpiritualMastery #LetGo #Acceptance #YinAndYang #MentalHealth #PersonalGrowth #InnerStability #MartialArts #Meditation #SelfDiscovery #PresentMoment #ConsciousLiving #DailyPractice #TransformYourMind #WayOfTheMaster #UnconditionalPeace #FindYourCenter #SpiritualAwakening #MindBodySpirit #WisdomTeachings #SpiritualGrowth #MindfulLiving #LetGoAndBe
